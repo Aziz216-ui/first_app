@@ -1,0 +1,8 @@
+.navbar {
+    margin-bottom: 2rem;
+}
+
+.nav-link.active {
+    color: #667eea !important;
+    font-weight: 600;
+}
